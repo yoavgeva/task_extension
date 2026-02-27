@@ -1,5 +1,9 @@
 # TaskExtension
 
+> **Deprecated** — This package has been merged into [`resiliency`](https://github.com/yoavgeva/resiliency).
+> Use `Resiliency.Race`, `Resiliency.AllSettled`, `Resiliency.Map`, and `Resiliency.FirstOk` instead.
+> This repo is archived and will not receive further updates.
+
 [![CI](https://github.com/yoavgeva/task_extension/actions/workflows/ci.yml/badge.svg)](https://github.com/yoavgeva/task_extension/actions/workflows/ci.yml)
 [![Hex.pm](https://img.shields.io/hexpm/v/task_extension.svg)](https://hex.pm/packages/task_extension)
 [![Docs](https://img.shields.io/badge/hex-docs-blue.svg)](https://hexdocs.pm/task_extension)
